@@ -39,4 +39,4 @@ If you are unfamiliar with source control, it is like a save file in game. [Read
 If you had not change the repository's name when forking it, then it should be live at `yourusername.github.io/rogue-trader-character-sheet/`
 
 # Downside to this method
-Your un-minified, pre-obfuscation source code will be public. Anyone could create a copy of it by (Fork)[]. 
+Your un-minified, pre-obfuscation source code will be public. Anyone could create a copy of it by (Forking it)[https://github.com/bloodpraxis/rogue-trader-character-sheet/wiki/Absolute-Beginner-Tutorial#fork] (You have just learned this moments ago! Cool right?) 
