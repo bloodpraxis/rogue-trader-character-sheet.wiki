@@ -15,11 +15,11 @@ To get the codebase to be editable, you must first create a copy of the codebase
 3. (Optional) If you want to, you can change the repository's name and description.
 4. Click 'Create Fork'
 5. You should be redirected to the fork that you have created.
-Alternatively, go to your profile at github.com/`yourusername` or click your profile picture on the top right > `Your Profile`. On your profile page, click the `Repositories` button and go to the fork that you have created.
+Alternatively, go to your profile at github.com/`[yourusernamehere]` or click your profile picture on the top right > `Your Profile`. On your profile page, click the `Repositories` button and go to the fork that you have created.
 
 # Edit 
-1. On your repository's page, take a look at the URL e.g `github.com/bloodpraxis/rogue-trader-character-sheet`
-2. Replace the `.com` in the url with `.dev` -> `github.dev/bloodpraxis/rogue-trader-character-sheet`
+1. On your repository's page, take a look at the URL e.g `github.com/[yourusernamehere]/rogue-trader-character-sheet`
+2. Replace the `.com` in the url with `.dev` -> `github.dev/[yourusernamehere]/rogue-trader-character-sheet`
 3. Log in and start editing. View the basic data edit guide here.
 
 # Deploy
@@ -34,9 +34,9 @@ If you are unfamiliar with source control, it is like a save file in game. [Read
 
 3. Click `Commit & Push`.
 4. After committing these changes, it will take a minute or two for GitHub to publish your changes.
-5. View your hard work at `yourusername.github.io/nameoftherepo`
+5. View your hard work at `[yourusernamehere].github.io/nameoftherepo`
 
-If you had not change the repository's name when forking it, then it should be live at `yourusername.github.io/rogue-trader-character-sheet/`
+If you had not change the repository's name when forking it, then it should be live at `[yourusernamehere].github.io/rogue-trader-character-sheet/`
 
 # Downside to this method
-Your un-minified, pre-obfuscation source code will be public. Anyone could create a copy of it by (Forking it)[https://github.com/bloodpraxis/rogue-trader-character-sheet/wiki/Absolute-Beginner-Tutorial#fork] (You have just learned this moments ago! Cool right?) 
+Your un-minified, pre-obfuscation source code will be public. Anyone could create a copy of it by [Forking it](https://github.com/bloodpraxis/rogue-trader-character-sheet/wiki/Absolute-Beginner-Tutorial#fork)
