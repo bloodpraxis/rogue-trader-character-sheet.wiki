@@ -1,7 +1,9 @@
 Don't have any prior experience making websites? The word "NPM" means absolutely nothing to you? No problem.
 
 # Getting started
-In this tutorial, you will not have to download any additional software or install anything on your machine.
+In this tutorial, you will not have to download any additional software or install anything on your machine. You will do everything in your browser. There's a [a downside to it](https://github.com/bloodpraxis/rogue-trader-character-sheet/wiki/Absolute-Beginner-Tutorial#downside-to-this-method).
+
+Please weigh the pros and cons before proceeding.
 
 # What you need
 * A GitHub account and have logged into it
