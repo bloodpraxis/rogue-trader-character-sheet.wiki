@@ -3,7 +3,7 @@ Don't have any prior experience making websites? The word "npm" means absolutely
 # Getting started
 In this tutorial, you will not have to download any additional software or install anything on your machine. You will do everything in your browser. You do not need anything but your GitHub account. 
 
-There are three methods that you could use to edit code on your browser. Personally, I recommend [Method #3.](https://github.com/bloodpraxis/rogue-trader-character-sheet/wiki/Absolute-Beginner-Tutorial/_edit#method-3-codespace)
+There are three methods that you could use to edit code on your browser. Personally, I recommend [Method #3.](https://github.com/bloodpraxis/rogue-trader-character-sheet/wiki/Absolute-Beginner-Tutorial/#method-3-codespace)
 
 There's a [a downside to all these](https://github.com/bloodpraxis/rogue-trader-character-sheet/wiki/Absolute-Beginner-Tutorial#downside).
 
