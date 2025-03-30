@@ -1,7 +1,9 @@
 Don't have any prior experience making websites? The word "npm" means absolutely nothing to you? No problem.
 
 # Getting started
-In this tutorial, you will not have to download any additional software or install anything on your machine. You will do everything in your browser. There's a [a downside to it](https://github.com/bloodpraxis/rogue-trader-character-sheet/wiki/Absolute-Beginner-Tutorial#downside-to-this-method).
+In this tutorial, you will not have to download any additional software or install anything on your machine. You will do everything in your browser. You do not need anything but your GitHub account.
+
+However, there's a [a downside to it](https://github.com/bloodpraxis/rogue-trader-character-sheet/wiki/Absolute-Beginner-Tutorial#downside-to-this-method).
 
 Please weigh the pros and cons before proceeding.
 
@@ -89,4 +91,4 @@ If you are unfamiliar with source control, it is like a save file in game. [Read
 If you had not change the repository's name when forking it, then it should be live at `[yourusernamehere].github.io/rogue-trader-character-sheet/`
 
 # Downside to this method
-Hosting on GitHub Page means your repository is public. That means, your un-minified, pre-obfuscation source code will be public. Anyone could create a copy of it by [Forking it](https://github.com/bloodpraxis/rogue-trader-character-sheet/wiki/Absolute-Beginner-Tutorial#fork)
+Free hosting on GitHub Pages means your repository is public. That means, your un-minified, pre-obfuscation source code is be public. Anyone could create a copy of it by [Forking it](https://github.com/bloodpraxis/rogue-trader-character-sheet/wiki/Absolute-Beginner-Tutorial#fork)
