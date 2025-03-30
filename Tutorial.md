@@ -49,7 +49,7 @@ Non-layout data are stored in these files. Open them and start editing to make t
 
 You can then view your deployed site at `[yourusername].github.io/[thisrepositoryname]`. 
 
-- If you don't want every single commit to be automatically deployed to GitHub Pages, delete the workflow above^, and instead use [Manual Build and Deploy](https://github.com/bloodpraxis/rogue-trader-character-sheet/actions/workflows/build.yml) by clicking the "Run Workflow" button.
+- If you don't want every single commit to be automatically deployed to GitHub Pages, [disable the workflow](https://docs.github.com/en/actions/managing-workflow-runs-and-deployments/managing-workflow-runs/disabling-and-enabling-a-workflow#disabling-a-workflow) above^, and instead use [Manual Build and Deploy](https://github.com/bloodpraxis/rogue-trader-character-sheet/actions/workflows/build.yml) by clicking the "Run Workflow" button.
 
 - If you have not commit and pushed to the `main` branch, yet still wants to deploy to GitHub Pages, use:
 ```bash
@@ -87,7 +87,7 @@ Depends on your hosting service of choosing, the instructions might be different
 
 For Neocities:
 
-  1. Create a folder with the name of the subdirectory that you've specified in `paths.base` in step 1.
+  1. Create a folder using the name of the subdirectory that you've specified in `paths.base` in step 1 on Neocities' file manager.
 
   2. Open that folder and upload the build output found in `[root directory]\build`
  
