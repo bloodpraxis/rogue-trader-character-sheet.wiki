@@ -1,11 +1,13 @@
-Don't have any prior experience making websites? The word "npm" means absolutely nothing to you? No problem.
+Don't have any prior experience making websites? The word "npm" means absolutely nothing to you? Don't want to install a bunch of stuff onto your PC? No problem.
 
 # Getting started
-In this tutorial, you will not have to download any additional software or install anything on your machine. You will do everything in your browser. You do not need anything but your GitHub account.
+In this tutorial, you will not have to download any additional software or install anything on your machine. You will do everything in your browser. You do not need anything but your GitHub account. 
 
-However, there's a [a downside to it](https://github.com/bloodpraxis/rogue-trader-character-sheet/wiki/Absolute-Beginner-Tutorial#downside-to-this-method).
+There are three methods that you could use to edit code on your browser. Personally, I recommend [Method #3.](https://github.com/bloodpraxis/rogue-trader-character-sheet/wiki/Absolute-Beginner-Tutorial/_edit#method-3-codespace)
 
-Please weigh the pros and cons before proceeding.
+There's a [a downside to all these](https://github.com/bloodpraxis/rogue-trader-character-sheet/wiki/Absolute-Beginner-Tutorial#downside).
+
+Please weigh the pros and cons before proceeding. 
 
 # What you need
 * A GitHub account and have logged into it
@@ -56,7 +58,7 @@ And that's when Method 2 comes in handy.
 
 ## Method 2: Edit on GitHub.dev
 
-GitHub.dev provides basic error checking. Before editing, please wait for a few seconds for this feature to load.
+GitHub.dev provides basic error checking. Still not the best, but it is free. Before editing, please wait for a few seconds for this feature to load.
 
 ![image](https://github.com/user-attachments/assets/4531a36d-ea0e-4dee-b1ce-dddc818b91a6)
 
@@ -69,8 +71,6 @@ Example: a `,` is missing after `originTabOpen: true`. The code editor would war
 1. On your repository's page, take a look at the URL e.g `github.com/[yourusernamehere]/rogue-trader-character-sheet`
 2. Replace the `.com` in the url with `.dev` -> `github.dev/[yourusernamehere]/rogue-trader-character-sheet`
 3. Log in and start editing. The files that you should be editing can be found in `src/lib/components/Data/` as shown in the screenshot above.
-
-For a more comprehensive data editing guide, you can view it guide here.
 
 If you are interested, you can read more about [the GitHub.dev web-based code editor here](https://docs.github.com/en/codespaces/the-githubdev-web-based-editor).
 
@@ -90,5 +90,48 @@ If you are unfamiliar with source control, it is like a save file in game. [Read
 
 If you had not change the repository's name when forking it, then it should be live at `[yourusernamehere].github.io/rogue-trader-character-sheet/`
 
-# Downside to this method
+## Method 3: Codespace
+Codespace has uses the same code editor as GitHub.dev, however it provides terminal access. You can preview changes to your website before pushing it online, and it has the best error checking of all the above methods. However, it is only free for a certain amount of usage time each months.  
+
+[Read about GitHub.dev vs Codespace here](https://docs.github.com/en/codespaces/the-githubdev-web-based-editor#codespaces-and-githubdev)
+
+[Read about Codespace free plan here](https://docs.github.com/en/billing/managing-billing-for-your-products/managing-billing-for-github-codespaces/about-billing-for-github-codespaces#monthly-included-storage-and-core-hours-for-personal-accounts)
+
+# Setup
+
+1. Using the "Code" dropdown, click on "Create Codespace"
+
+![create codespace](https://github.com/user-attachments/assets/114f0d0a-56ab-4aeb-808b-650e89e4fa58)
+
+You should be greeted with something similar to this. 
+
+![codespace start](https://github.com/user-attachments/assets/cd403f94-f31c-4cdc-9ad9-d3b5c042cf77)
+
+The bottom section is the Terminal. If it is not open by default, you can press `Ctrl + `` to open the terminal.
+
+2. In the terminal, type `npm install`
+
+3. After the command finished, type `npm run dev` to start development server.
+
+![run dev](https://github.com/user-attachments/assets/7a0a4e5a-aa30-4b7c-9b5f-af2da4349f26)
+
+Click "Open in Browser" to preview the current state of your website.
+
+4. Start editing. Any changes you made will be visible on the preview when you save a file. 
+
+Additionally, If there are any pop up that suggest installing extensions, click install and or enable. 
+
+![enable extension](https://github.com/user-attachments/assets/899c7a92-3d04-4c93-8540-f8b255ac3ef9)
+
+
+![install extension codespace](https://github.com/user-attachments/assets/613c3e0c-b882-41e2-bdcb-e28f1967ef54)
+
+## Deploy
+
+When you are happy with the changes you've made and seen, it's time to deploy your website. 
+
+To make your changes public and viewable with a shareable link at `[yourusernamehere].github.io/rogue-trader-character-sheet`, you must [deploy it using GitHub Pages.](https://github.com/bloodpraxis/rogue-trader-character-sheet/wiki/Absolute-Beginner-Tutorial/#deploy)
+ 
+
+# Downside
 Free hosting on GitHub Pages means your repository is public. That means, your un-minified, pre-obfuscation source code is be public. Anyone could create a copy of it by [Forking it](https://github.com/bloodpraxis/rogue-trader-character-sheet/wiki/Absolute-Beginner-Tutorial#fork)
