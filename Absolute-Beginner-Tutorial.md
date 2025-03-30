@@ -23,7 +23,45 @@ To get the codebase to be editable, you must first create a copy of the codebase
 5. You should be redirected to the fork that you have created.
 Alternatively, go to your profile at github.com/`[yourusernamehere]` or click your profile picture on the top right > `Your Profile`. On your profile page, click the `Repositories` button and go to the fork that you have created.
 
+# Get it all online
+To make your changes public and viewable with a shareable link at `[yourusernamehere].github.io/rogue-trader-character-sheet`, a process called deploy must be done. 
+
+There are a few thing included in this repository that aid this process.
+
+## GitHub Actions
+
+Navigate to your repository's page. The URL should follow the pattern `github.com/[youruernamehere]/rogue-trader-character-sheet`
+
+Click on `Actions` and enable them.
+
+![enable workflow](https://github.com/user-attachments/assets/41d3521f-9f6b-42bc-a177-7ef3a31af358)
+
+After enabling workflows, you should end up with these two:
+
+![workflows](https://github.com/user-attachments/assets/0f8649f9-9cf5-4a04-94cd-e2834aa2b4d6)
+
+Click and run the `Manual Build and Deploy` workflow.
+
+![run workflow](https://github.com/user-attachments/assets/3749498c-5dd0-46f3-8c6b-c64dcae7c443)
+
+After running this workflow for the first time, you should now have a branch called `gh-pages`.
+
+Navigate to the `Settings` tab, scroll down to `Pages`. Set `Build and deployment source` to `Deploy from a branch`. 
+
+Set the branch to `gh-pages` and click Save.
+
+![gh pages setup](https://github.com/user-attachments/assets/2d3b138e-9e9a-4e74-ab81-26176b6049b3)
+
+Wait for a little, and when you go back to the `Code` page, you should see something like this on the bottom right side.
+
+![deployment success](https://github.com/user-attachments/assets/e190ca0a-9018-4485-94b6-20b352ec6eb3)
+
+You can click on it, and on the page that opens up, there will be a link to your live website.
+
 # Edit 
+
+I recommend Method #3, but there are useful things in the two that I written before I found out about 3, so I'll be leaving all as is.
+
 ## Method 1: Edit directly on GitHub.com
 
 1. Navigate to your repository's page. The URL should follow the pattern `github.com/[youruernamehere]/rogue-trader-character-sheet`
@@ -128,9 +166,7 @@ Additionally, If there are any pop up that suggest installing extensions, click 
 
 ## Deploy
 
-When you are happy with the changes you've made and seen, it's time to deploy your website. 
-
-To make your changes public and viewable with a shareable link at `[yourusernamehere].github.io/rogue-trader-character-sheet`, you must [deploy it using GitHub Pages.](https://github.com/bloodpraxis/rogue-trader-character-sheet/wiki/Absolute-Beginner-Tutorial/#deploy)
+When you are happy with the changes you've made, it's time to deploy them to your live website [using GitHub Pages.](https://github.com/bloodpraxis/rogue-trader-character-sheet/wiki/Absolute-Beginner-Tutorial/#deploy)
  
 
 # Downside
